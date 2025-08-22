@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # InstaBrief AI
 
 An AI-powered document summarization tool that processes multi-page PDFs, extracts text and images, summarizes content, and generates captions for embedded visuals like charts or diagrams.
@@ -161,3 +162,6 @@ If you have any questions or need help, please open an issue on GitHub or contac
 ---
 
 **Built with ❤️ for efficient document processing and AI-powered insights**
+=======
+# instabrief-ai
+>>>>>>> 944a5167711d667920cf41c0f76fbbb3e88d25d6
